@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 🖥️ MuseAi Desktop Windows 11 is here.
 
 <img width="2560" height="1440" alt="muse_12_windows_widgets" src="https://github.com/user-attachments/assets/517baf91-9251-4359-9403-b167c318b2a4" />
