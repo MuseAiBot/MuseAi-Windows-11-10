@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Windows-11-10, please cite it as below."
+type: software
+title: MuseAi-Windows-11-10
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "🖥️ MuseAi Desktop Windows 11 is here. Your second Muse in its own window. No browser tab juggling. No browser. No tab chaos. Just Muse.  MuseAi Desktop Windows 11 is here. Your second Muse lives in its own window — not buried in Chrome with 40 tabs. Build, chat, and ship faster on Windows 11.  One installer. One window. Zero juggling."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-Windows-11-10"
+url: "https://museaibot.github.io/MuseAi-Windows-11-10/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
