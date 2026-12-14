@@ -2,7 +2,7 @@
 
 ![MuseAi-Windows-11-10](assets/hero.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Windows-11-10&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Windows-11-10 banner" />
+
 # MuseAi-Windows-11-10
 > 🖥️ MuseAi Desktop Windows 11 is here. Your second Muse in its own window. No browser tab juggling. No browser. No tab chaos. Just Muse. MuseAi Desktop Windows 11 is here. Your second Muse lives in its own window — not buried in Chrome with 40 tabs. Build, chat, and ship faster on Windows 11. One installer. One window. Zero juggling.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
